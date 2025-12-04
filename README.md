@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi there 👋 I’m Yolanda Petunia Ntuli
 
-<!--
-**Landa21/Landa21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m an IT graduate and **aspiring software developer** with a passion for building **efficient and user-friendly applications**.  
 
-Here are some ideas to get you started:
+- 🔭 I’m currently working on **React Native projects** as I learn mobile app development.  
+- 🌱 I’m currently learning **React Native, advanced JavaScript, and cloud security**.  
+- 👯 I’m looking to collaborate on projects that involve **web or mobile development and innovative tech solutions**.  
+- 🤔 I’m looking for help with **building scalable systems and improving my coding skills**.  
+- 💬 Ask me about **Java, C#, JavaScript, React Native, cloud computing, or software development**.  
+- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/yolandapetunia/) | [Email](yolandapetunia8@gmail.com)  
+- 😄 Pronouns: **She/Her**  
+- ⚡ Fun fact: I love **solving problems and creating practical tech solutions**.  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’m excited to **learn, grow, and create impactful software solutions**. Feel free to connect and collaborate! 🚀
