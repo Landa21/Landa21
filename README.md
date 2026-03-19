@@ -1,14 +1,41 @@
-## Hi there 👋 I’m Yolanda Petunia Ntuli
+Here’s your updated README with **cloud security removed** and everything kept clean and consistent:
 
-I’m an IT graduate and **aspiring software developer** with a passion for building **efficient and user-friendly applications**.  
+---
 
-- 🔭 I’m currently working on **React Native projects** as I learn mobile app development.  
-- 🌱 I’m currently learning **React Native, advanced JavaScript, and cloud security**.  
-- 👯 I’m looking to collaborate on projects that involve **web or mobile development and innovative tech solutions**.  
-- 🤔 I’m looking for help with **building scalable systems and improving my coding skills**.  
-- 💬 Ask me about **Java, C#, JavaScript, React Native, cloud computing, or software development**.  
-- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/yolandapetunia/) | [Email](yolandapetunia8@gmail.com)  
-- 😄 Pronouns: **She/Her**  
-- ⚡ Fun fact: I love **solving problems and creating practical tech solutions**.  
+## 👋 Hi, I’m Yolanda Petunia Ntuli
 
-I’m excited to **learn, grow, and create impactful software solutions**. Feel free to connect and collaborate! 🚀
+I’m an **IT graduate** and **aspiring software developer** passionate about building **efficient, scalable, and user-friendly applications**.
+
+---
+
+### 🚀 About Me
+
+* 🔭 Currently working on **React Native projects** while exploring mobile app development
+* 🌱 Learning **React Native and advanced JavaScript**
+* 👯 Open to collaborating on **web and mobile development projects** as well as **innovative tech solutions**
+* 🤔 Looking to improve in **building scalable systems and strengthening coding skills**
+
+---
+
+### 💡 Skills & Interests
+
+* 💬 Ask me about:
+  **Java | C# | JavaScript | React Native | Cloud Computing | Software Development**
+
+---
+
+### 📫 Connect With Me
+
+* 🔗 [LinkedIn](https://www.linkedin.com/in/yolandapetunia/)
+* 📧 [yolandapetunia8@gmail.com](mailto:yolandapetunia8@gmail.com)
+
+---
+
+### 🌟 Personal
+
+* 😄 Pronouns: **She/Her**
+* ⚡ Fun fact: I enjoy **solving problems and building practical tech solutions**
+
+---
+
+✨ *I’m driven to learn, grow, and build impactful software. Let’s connect and collaborate!*
